@@ -13,7 +13,8 @@
 Para provocar conflicto vas a editar la **misma línea** en ambas ramas.
 
 **INSTRUCCIÓN IMPORTANTE:**
-- `CODIGO_CONTROL: merge`. No la copies, no la muevas, no la dupliques.
+
+- `CODIGO_CONTROL: RESUELTO (develop + merge)`. No la copies, no la muevas, no la dupliques.
 
 **LÍNEA OBJETIVO (NO BORRAR):**
 `CODIGO_CONTROL: PENDIENTE`
